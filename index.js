@@ -45,6 +45,9 @@ app.use("/api/blogs", blogRoutes);
 app.use("/api/roles", roleRoutes);
 app.use("/api/cart", cartRoutes);
 
+app.use("/", (req, res) => {
+  res.send("API is running....");
+});
 
 app.listen(PORT, () => {
   console.log(`server is running on ${PORT}`);
